@@ -68,13 +68,6 @@ Aplikasi catatan modern dan cantik dengan fitur lengkap untuk mengelola catatan 
 - 🎪 **Rich Notifications** dengan icons dan gradient animation
 - 📱 **Fully Responsive** untuk semua ukuran layar
 
-## 📱 Dukungan Browser
-
-- ✅ Chrome/Edge (Recommended)
-- ✅ Firefox
-- ✅ Safari
-- ✅ Opera
-
 ## 🛠️ Teknologi
 
 - HTML5
@@ -82,14 +75,20 @@ Aplikasi catatan modern dan cantik dengan fitur lengkap untuk mengelola catatan 
 - Vanilla JavaScript (tanpa framework)
 - LocalStorage API
 
-## 📄 Lisensi
+## 📸 Screenshot
 
-Free to use - Gunakan sesuka Anda!
+## Tampilan Awal
+<img width="1920" height="1309" alt="screencapture-127-0-0-1-5500-index-html-2026-01-21-13_41_32" src="https://github.com/user-attachments/assets/a3a3f48c-fb1a-488b-8ed7-4f41a636bd59" />
 
----
+## Tampilan Ketika Ingin Menambahkan Catatan
+<img width="1920" height="1269" alt="screencapture-127-0-0-1-5500-index-html-2026-01-21-13_43_06" src="https://github.com/user-attachments/assets/240e6331-9a0c-4ffb-902a-737ccadcbd50" />
+
+## Tampilan Ketika Catatan Berhasil Ditambahkan
+<img width="1920" height="1138" alt="screencapture-127-0-0-1-5500-index-html-2026-01-21-13_45_23" src="https://github.com/user-attachments/assets/428aaac1-96fd-4823-b5f0-d1a4b3294193" />
+
+## 👨‍💻 Dibuat Oleh
+
+**013Fauzan-gif**
 
 **Dibuat dengan ❤️ untuk kemudahan mengelola catatan Anda**
 
-=======
-# Notes-App
->>>>>>> e4df1376d5a66da0320d21d360e902c74d779ee6
