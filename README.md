@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📝 Aplikasi Catatan
 
 Aplikasi catatan modern dan cantik dengan fitur lengkap untuk mengelola catatan Anda.
@@ -89,3 +90,6 @@ Free to use - Gunakan sesuka Anda!
 
 **Dibuat dengan ❤️ untuk kemudahan mengelola catatan Anda**
 
+=======
+# Notes-App
+>>>>>>> e4df1376d5a66da0320d21d360e902c74d779ee6
